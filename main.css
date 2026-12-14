@@ -1,0 +1,28 @@
+:root,
+:host {
+    --bs-font-sans-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+    --bs-body-font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+    --bs-body-font-weight: 400;
+
+    /* Headings (h1–h6 and .h1–.h6) */
+    --bs-heading-font-family: "Playfair Display", Georgia, serif;
+    --bs-heading-font-weight: 700; /* Bootstrap defaults to 500; 700 gives serif headings proper punch */
+    --bs-heading-line-height: 1.2;
+
+    /* Bold & Emphasis weights (used by <strong>, <b>, .fw-bold, .fw-semibold) */
+    --bs-font-weight-normal: 400;
+    --bs-font-weight-medium: 500;
+    --bs-font-weight-semibold: 600;
+    --bs-font-weight-bold: 700;
+    --bs-font-weight-bolder: 800;
+}
+
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+    font-family: var(--bs-heading-font-family);
+    font-weight: 800;
+}
+
+body,
+p {
+    font-family: "Playfair Display", Georgia, serif !important;
+}
